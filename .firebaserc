@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "zap-shift-c2b6d",
+    "prod": "zap-shift-c2b6d"
+  },
+  "targets": {},
+  "etags": {}
+}
